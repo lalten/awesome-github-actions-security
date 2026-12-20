@@ -45,6 +45,8 @@ I'm currently using [all four of these scanners](https://github.com/johnbillion/
   Provides network egress filtering and runtime security for GitHub-hosted and self-hosted runners.
 * [Secure-Repo](https://github.com/step-security/secure-repo)  
   Automatically applies security best practices in your GitHub repository. Covers GitHub Actions workflows plus a few other security related configurations.
+* [check-gha-pinning](https://github.com/lalten/check-gha-pinning)  
+  A pre-commit hook and CLI that fails when a workflow uses an action that isn't pinned to a full commit SHA, or a container image without a digest. It can rewrite the references in place, and check that version comments match the pinned commits. Gives local feedback before GitHub's own pinning policy rejects a workflow.
 
 ## Shell script scanning
 
